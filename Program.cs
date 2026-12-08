@@ -1,6 +1,7 @@
 ﻿
 using Konsoll_ToDo;
 
+AddTask newTask = new AddTask();
 Menu menu = new Menu();
 List<string> toDo = new List<string>();
 int count = 0;
@@ -20,5 +21,6 @@ else
         Console.WriteLine($"  {count}. {item}");
     }
     menu.Show();
+    var choice = Console.ReadLine();
+    if (choice == "1") newTask.Add();
 }
-
